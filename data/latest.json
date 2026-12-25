@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T22:46:49.449304+00:00",
+  "updated": "2026-12-25T03:01:08.002676+00:00",
   "report": "reports/2026-12-22.md",
   "tickers": {
     "GROQ": {
       "last": {
-        "ts": "2026-12-24T22:46:51.074732+00:00",
+        "ts": "2026-12-25T03:01:10.475744+00:00",
         "ticker": "GROQ",
         "model": "llama-3.3-70b-versatile",
         "n": 8,
@@ -19,7 +19,7 @@
         "tok_per_sec": 0.0
       },
       "prev": {
-        "ts": "2026-12-23T21:16:44.733715+00:00",
+        "ts": "2026-12-24T02:29:57.698003+00:00",
         "ticker": "GROQ",
         "model": "llama-3.3-70b-versatile",
         "n": 8,
@@ -37,7 +37,7 @@
     },
     "L8B": {
       "last": {
-        "ts": "2026-12-24T22:46:52.787379+00:00",
+        "ts": "2026-12-25T03:01:12.948738+00:00",
         "ticker": "L8B",
         "model": "llama-3.1-8b-instant",
         "n": 8,
@@ -52,7 +52,7 @@
         "tok_per_sec": 0.0
       },
       "prev": {
-        "ts": "2026-12-23T21:16:47.101138+00:00",
+        "ts": "2026-12-24T02:29:59.977254+00:00",
         "ticker": "L8B",
         "model": "llama-3.1-8b-instant",
         "n": 8,
@@ -70,34 +70,34 @@
     },
     "OSS": {
       "last": {
-        "ts": "2026-12-24T22:46:56.674035+00:00",
+        "ts": "2026-12-25T03:01:17.417088+00:00",
         "ticker": "OSS",
         "model": "openai/gpt-oss-120b",
         "n": 8,
         "errors": 0,
         "error_rate": 0.0,
-        "ttft_p50": 180.8,
-        "ttft_p95": 328.4,
-        "ttft_p99": 328.4,
-        "total_p50": 230.4,
-        "total_p95": 380.2,
-        "total_p99": 380.2,
-        "tok_per_sec": 313.5
+        "ttft_p50": 183.1,
+        "ttft_p95": 318.9,
+        "ttft_p99": 318.9,
+        "total_p50": 237.4,
+        "total_p95": 392.5,
+        "total_p99": 392.5,
+        "tok_per_sec": 296.8
       },
       "prev": {
-        "ts": "2026-12-23T21:16:51.773775+00:00",
+        "ts": "2026-12-24T02:30:04.107169+00:00",
         "ticker": "OSS",
         "model": "openai/gpt-oss-120b",
         "n": 8,
         "errors": 0,
         "error_rate": 0.0,
-        "ttft_p50": 224.8,
-        "ttft_p95": 364.6,
-        "ttft_p99": 364.6,
-        "total_p50": 277.2,
-        "total_p95": 418.9,
-        "total_p99": 418.9,
-        "tok_per_sec": 261.1
+        "ttft_p50": 134.4,
+        "ttft_p95": 271.5,
+        "ttft_p99": 271.5,
+        "total_p50": 184.1,
+        "total_p95": 319.3,
+        "total_p99": 319.3,
+        "tok_per_sec": 341.1
       },
       "status": "TRADING"
     },
@@ -151,11 +151,11 @@
         "tok_per_sec": 27.7
       },
       "prev": null,
-      "status": "TRADING"
+      "status": "DELISTED"
     },
     "CBRS": {
       "last": {
-        "ts": "2026-12-24T22:47:00.022053+00:00",
+        "ts": "2026-12-25T03:01:20.044892+00:00",
         "ticker": "CBRS",
         "model": "gpt-oss-120b",
         "n": 8,
@@ -170,7 +170,7 @@
         "tok_per_sec": 0.0
       },
       "prev": {
-        "ts": "2026-12-23T21:16:54.282750+00:00",
+        "ts": "2026-12-24T02:30:09.323549+00:00",
         "ticker": "CBRS",
         "model": "gpt-oss-120b",
         "n": 8,
@@ -203,7 +203,7 @@
         "tok_per_sec": 0.0
       },
       "prev": null,
-      "status": "HALTED"
+      "status": "DELISTED"
     }
   }
 }

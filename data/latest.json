@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T20:48:43.466457+00:00",
-  "report": "reports/2026-12-22.md",
+  "updated": "2026-12-27T00:38:19.635631+00:00",
+  "report": "reports/2026-12-26.md",
   "tickers": {
     "GROQ": {
       "last": {
-        "ts": "2026-12-26T20:48:46.387570+00:00",
+        "ts": "2026-12-27T00:38:22.052267+00:00",
         "ticker": "GROQ",
         "model": "llama-3.3-70b-versatile",
         "n": 8,
@@ -37,7 +37,7 @@
     },
     "L8B": {
       "last": {
-        "ts": "2026-12-26T20:48:49.190401+00:00",
+        "ts": "2026-12-27T00:38:24.443220+00:00",
         "ticker": "L8B",
         "model": "llama-3.1-8b-instant",
         "n": 8,
@@ -70,19 +70,19 @@
     },
     "OSS": {
       "last": {
-        "ts": "2026-12-26T20:48:54.318843+00:00",
+        "ts": "2026-12-27T00:38:29.329742+00:00",
         "ticker": "OSS",
         "model": "openai/gpt-oss-120b",
         "n": 8,
         "errors": 0,
         "error_rate": 0.0,
-        "ttft_p50": 272.1,
-        "ttft_p95": 357.2,
-        "ttft_p99": 357.2,
-        "total_p50": 329.7,
-        "total_p95": 406.0,
-        "total_p99": 406.0,
-        "tok_per_sec": 267.3
+        "ttft_p50": 256.0,
+        "ttft_p95": 352.7,
+        "ttft_p99": 352.7,
+        "total_p50": 312.3,
+        "total_p95": 396.6,
+        "total_p99": 396.6,
+        "tok_per_sec": 282.6
       },
       "prev": {
         "ts": "2026-12-25T22:46:58.219059+00:00",
@@ -103,7 +103,7 @@
     },
     "QWEN": {
       "last": {
-        "ts": "2026-12-26T20:48:56.956088+00:00",
+        "ts": "2026-12-27T00:38:31.688667+00:00",
         "ticker": "QWEN",
         "model": "qwen/qwen3-32b",
         "n": 6,
@@ -136,26 +136,26 @@
     },
     "GMNI": {
       "last": {
-        "ts": "2026-12-23T00:25:30.518543+00:00",
+        "ts": "2026-12-27T00:38:47.747944+00:00",
         "ticker": "GMNI",
         "model": "gemini-2.5-flash",
         "n": 6,
         "errors": 0,
         "error_rate": 0.0,
-        "ttft_p50": 574.3,
-        "ttft_p95": 2800.4,
-        "ttft_p99": 2800.4,
-        "total_p50": 680.2,
-        "total_p95": 2814.7,
-        "total_p99": 2814.7,
-        "tok_per_sec": 27.7
+        "ttft_p50": 2429.3,
+        "ttft_p95": 2698.3,
+        "ttft_p99": 2698.3,
+        "total_p50": 2517.1,
+        "total_p95": 2818.3,
+        "total_p99": 2818.3,
+        "tok_per_sec": 15.8
       },
       "prev": null,
-      "status": "DELISTED"
+      "status": "TRADING"
     },
     "CBRS": {
       "last": {
-        "ts": "2026-12-26T20:49:00.292715+00:00",
+        "ts": "2026-12-27T00:38:50.813515+00:00",
         "ticker": "CBRS",
         "model": "gpt-oss-120b",
         "n": 8,
@@ -188,7 +188,7 @@
     },
     "OPRT": {
       "last": {
-        "ts": "2026-12-26T20:49:02.844893+00:00",
+        "ts": "2026-12-27T00:38:53.202093+00:00",
         "ticker": "OPRT",
         "model": "google/gemma-4-31b-it:free",
         "n": 6,
@@ -202,21 +202,7 @@
         "total_p99": 0.0,
         "tok_per_sec": 0.0
       },
-      "prev": {
-        "ts": "2026-12-23T00:25:34.863575+00:00",
-        "ticker": "OPRT",
-        "model": "google/gemma-4-31b-it:free",
-        "n": 6,
-        "errors": 6,
-        "error_rate": 1.0,
-        "ttft_p50": 0.0,
-        "ttft_p95": 0.0,
-        "ttft_p99": 0.0,
-        "total_p50": 0.0,
-        "total_p95": 0.0,
-        "total_p99": 0.0,
-        "tok_per_sec": 0.0
-      },
+      "prev": null,
       "status": "HALTED"
     }
   }

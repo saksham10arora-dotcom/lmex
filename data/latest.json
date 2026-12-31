@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T21:16:09.697526+00:00",
+  "updated": "2026-12-31T02:33:26.538142+00:00",
   "report": "reports/2026-12-26.md",
   "tickers": {
     "GROQ": {
       "last": {
-        "ts": "2026-12-30T21:16:12.289472+00:00",
+        "ts": "2026-12-31T02:33:29.371758+00:00",
         "ticker": "GROQ",
         "model": "llama-3.3-70b-versatile",
         "n": 8,
@@ -19,7 +19,7 @@
         "tok_per_sec": 0.0
       },
       "prev": {
-        "ts": "2026-12-29T17:55:17.967003+00:00",
+        "ts": "2026-12-29T23:28:56.474429+00:00",
         "ticker": "GROQ",
         "model": "llama-3.3-70b-versatile",
         "n": 8,
@@ -37,7 +37,7 @@
     },
     "L8B": {
       "last": {
-        "ts": "2026-12-30T21:16:14.566146+00:00",
+        "ts": "2026-12-31T02:33:32.089214+00:00",
         "ticker": "L8B",
         "model": "llama-3.1-8b-instant",
         "n": 8,
@@ -52,7 +52,7 @@
         "tok_per_sec": 0.0
       },
       "prev": {
-        "ts": "2026-12-29T17:55:20.195056+00:00",
+        "ts": "2026-12-29T23:28:59.221312+00:00",
         "ticker": "L8B",
         "model": "llama-3.1-8b-instant",
         "n": 8,
@@ -70,40 +70,40 @@
     },
     "OSS": {
       "last": {
-        "ts": "2026-12-30T21:16:19.583488+00:00",
+        "ts": "2026-12-31T02:33:37.040861+00:00",
         "ticker": "OSS",
         "model": "openai/gpt-oss-120b",
         "n": 8,
         "errors": 0,
         "error_rate": 0.0,
-        "ttft_p50": 317.3,
-        "ttft_p95": 510.8,
-        "ttft_p99": 510.8,
-        "total_p50": 359.1,
-        "total_p95": 530.8,
-        "total_p99": 530.8,
-        "tok_per_sec": 199.1
+        "ttft_p50": 217.1,
+        "ttft_p95": 324.7,
+        "ttft_p99": 324.7,
+        "total_p50": 267.9,
+        "total_p95": 372.5,
+        "total_p99": 372.5,
+        "tok_per_sec": 264.3
       },
       "prev": {
-        "ts": "2026-12-29T17:55:25.000875+00:00",
+        "ts": "2026-12-29T23:29:05.392688+00:00",
         "ticker": "OSS",
         "model": "openai/gpt-oss-120b",
         "n": 8,
         "errors": 0,
         "error_rate": 0.0,
-        "ttft_p50": 245.4,
-        "ttft_p95": 369.3,
-        "ttft_p99": 369.3,
-        "total_p50": 302.8,
-        "total_p95": 409.7,
-        "total_p99": 409.7,
-        "tok_per_sec": 250.9
+        "ttft_p50": 319.6,
+        "ttft_p95": 483.7,
+        "ttft_p99": 483.7,
+        "total_p50": 391.4,
+        "total_p95": 520.7,
+        "total_p99": 520.7,
+        "tok_per_sec": 170.6
       },
       "status": "TRADING"
     },
     "QWEN": {
       "last": {
-        "ts": "2026-12-30T14:14:48.478562+00:00",
+        "ts": "2026-12-31T02:33:39.619476+00:00",
         "ticker": "QWEN",
         "model": "qwen/qwen3-32b",
         "n": 6,
@@ -135,27 +135,13 @@
       "status": "HALTED"
     },
     "GMNI": {
-      "last": {
-        "ts": "2026-12-27T00:38:47.747944+00:00",
-        "ticker": "GMNI",
-        "model": "gemini-2.5-flash",
-        "n": 6,
-        "errors": 0,
-        "error_rate": 0.0,
-        "ttft_p50": 2429.3,
-        "ttft_p95": 2698.3,
-        "ttft_p99": 2698.3,
-        "total_p50": 2517.1,
-        "total_p95": 2818.3,
-        "total_p99": 2818.3,
-        "tok_per_sec": 15.8
-      },
+      "last": null,
       "prev": null,
       "status": "DELISTED"
     },
     "CBRS": {
       "last": {
-        "ts": "2026-12-30T21:16:22.384462+00:00",
+        "ts": "2026-12-31T02:33:42.361679+00:00",
         "ticker": "CBRS",
         "model": "gpt-oss-120b",
         "n": 8,
@@ -170,7 +156,7 @@
         "tok_per_sec": 0.0
       },
       "prev": {
-        "ts": "2026-12-29T17:55:27.421992+00:00",
+        "ts": "2026-12-29T23:29:08.420585+00:00",
         "ticker": "CBRS",
         "model": "gpt-oss-120b",
         "n": 8,
@@ -187,21 +173,7 @@
       "status": "HALTED"
     },
     "OPRT": {
-      "last": {
-        "ts": "2026-12-27T00:38:53.202093+00:00",
-        "ticker": "OPRT",
-        "model": "google/gemma-4-31b-it:free",
-        "n": 6,
-        "errors": 6,
-        "error_rate": 1.0,
-        "ttft_p50": 0.0,
-        "ttft_p95": 0.0,
-        "ttft_p99": 0.0,
-        "total_p50": 0.0,
-        "total_p95": 0.0,
-        "total_p99": 0.0,
-        "tok_per_sec": 0.0
-      },
+      "last": null,
       "prev": null,
       "status": "DELISTED"
     }
